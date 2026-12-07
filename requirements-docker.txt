@@ -6,15 +6,15 @@
 # pull in are not, except where a comment says why).
 
 # --- Web API ---
-fastapi==0.162.0
-uvicorn==0.54.0
+fastapi==0.165.0
+uvicorn==0.55.0
 websockets==17.4
 prometheus-client==0.26.0    # the API's /metrics for Prometheus; no dependencies of its own
 
 # --- Databases ---
-SQLAlchemy==2.1.8
+SQLAlchemy==2.1.9
 psycopg2-binary==2.9.13      # binary build: no compiler/libpq needed in the image
-pymongo==4.20.0              # 4.17 has HIGH CVEs (Trivy); 4.18-4.19 leak memory with TLS on Python 3.11
+pymongo==4.20.2              # 4.17 has HIGH CVEs (Trivy); 4.18-4.19 leak memory with TLS on Python 3.11
 dnspython==2.9.2             # comes with pymongo; pinned to the tested version
 
 # --- Data & ML ---
@@ -27,9 +27,9 @@ joblib==1.6.0
 requests==2.34.2
 websocket-client==1.9.2
 python-dotenv==1.2.4
-boto3==1.43.125              # AWS SDK: model upload/download in S3
+boto3==1.44.14              # AWS SDK: model upload/download in S3
 
 # --- Dashboard ---
 streamlit==1.67.0            # at least 1.66.1: the first release that allows Pillow 13
 pillow==13.0.0               # comes with streamlit; pinned: 12.x has CRITICAL CVEs (Trivy)
-plotly==7.1.0
+plotly==7.2.0
