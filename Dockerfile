@@ -13,7 +13,7 @@
 
 # Pinned by digest, so every build starts from exactly the same image: a tag such
 # as 3.11-slim moves whenever it is rebuilt. The tag says what the digest is.
-FROM python:3.11.18-slim-trixie@sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535 AS base
+FROM python:3.11.18-slim-trixie@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 AS base
 
 # PYTHONUNBUFFERED → print() / logs appear immediately in `docker compose logs`.
 # PYTHONDONTWRITEBYTECODE → Python writes no .pyc files at run time (the code is
